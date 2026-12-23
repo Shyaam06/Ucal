@@ -1,0 +1,5 @@
+{
+  "editor.formatOnSave": true,
+  "tailwindCSS.experimental.configFile": "frontend/tailwind.config.js",
+  "typescript.tsdk": "frontend/node_modules/typescript/lib"
+}
